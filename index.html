@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Oliy ta'lim muassasasi talabalari va o‘qituvchilari uchun zamonaviy elektron xizmatlar portali.">
+    <title>Oliy Ta'lim | Elektron xizmatlar portali</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome 6 Free Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- TOP BAR -->
+    <div class="topbar">
+        <div class="container topbar-content">
+            <div class="topbar-brand">
+                <i class="fa-solid fa-building-columns"></i>
+                <span>Oliy Ta'lim — Elektron xizmatlar portali</span>
+            </div>
+            <div class="topbar-links">
+                <a href="#utilities"><i class="fa-solid fa-calendar-days"></i> Dars jadvali</a>
+                <a href="#news"><i class="fa-solid fa-newspaper"></i> Yangiliklar</a>
+                <a href="https://github.com/ibragimovamubina535-byte/Mubina-Ibragimova" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-github"></i> GitHub kod
+                </a>
+                <span class="topbar-phone"><i class="fa-solid fa-phone"></i> +998 (74) 200-00-00</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <header id="mainHeader">
+        <div class="container navbar">
+            <a href="#home" class="logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <div class="logo-text">
+                    <strong>OLIY TA'LIM</strong>
+                    <span>ELEKTRON XIZMATLAR PORTALI</span>
+                </div>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Menyuni ochish" aria-expanded="false">
+                <i class="fa-solid fa-bars" id="toggleIcon"></i>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home"><i class="fa-solid fa-house-chimney"></i> Bosh sahifa</a></li>
+                <li><a href="#services"><i class="fa-solid fa-cubes"></i> Xizmatlar</a></li>
+                <li><a href="#utilities"><i class="fa-solid fa-layer-group"></i> Talaba kabineti</a></li>
+                <li><a href="#about"><i class="fa-solid fa-landmark"></i> Biz haqimizda</a></li>
+                <li><a href="#news"><i class="fa-solid fa-bullhorn"></i> Yangiliklar</a></li>
+                <li><a href="#contact"><i class="fa-solid fa-envelope"></i> Aloqa</a></li>
+                <li class="mobile-nav-cta-wrap">
+                    <a href="#contact" class="mobile-nav-cta-btn">
+                        <i class="fa-solid fa-paper-plane"></i> Onlayn murojaat
+                    </a>
+                </li>
+            </ul>
+
+            <a href="#contact" class="nav-button">
+                <i class="fa-solid fa-paper-plane"></i>
+                <span>Onlayn murojaat</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-glow hero-glow-1"></div>
+        <div class="hero-glow hero-glow-2"></div>
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    <span>Raqamli universitet • 24/7 elektron xizmatlar</span>
+                </div>
+                <h1>Elektron xizmatlar portali</h1>
+                <p>
+                    Oliy ta'lim muassasasi talabalari va o‘qituvchilari uchun zamonaviy, qulay va tezkor elektron xizmatlar yagona platformasi.
+                </p>
+                <div class="hero-actions">
+                    <a href="#services" class="btn btn-gold">
+                        <span>Xizmatlardan foydalanish</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-glass">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <span>Ariza holatini tekshirish</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-stats-panel">
+                <div class="hero-stat-card">
+                    <div class="hero-stat-icon"><i class="fa-solid fa-cubes"></i></div>
+                    <div>
+                        <strong id="heroServiceCount">6+</strong>
+                        <span>Elektron xizmatlar</span>
+                    </div>
+                </div>
+                <div class="hero-stat-card">
+                    <div class="hero-stat-icon"><i class="fa-solid fa-paper-plane"></i></div>
+                    <div>
+                        <strong id="heroRequestCount">0</strong>
+                        <span>Yuborilgan murojaatlar</span>
+                    </div>
+                </div>
+                <div class="hero-stat-card">
+                    <div class="hero-stat-icon"><i class="fa-solid fa-book-open"></i></div>
+                    <div>
+                        <strong id="heroBookCount">6</strong>
+                        <span>Elektron kitoblar</span>
+                    </div>
+                </div>
+                <div class="hero-stat-card">
+                    <div class="hero-stat-icon"><i class="fa-solid fa-clock"></i></div>
+                    <div>
+                        <strong>24/7</strong>
+                        <span>Onlayn qabul va kuzatuv</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <!-- ELEKTRON XIZMATLAR -->
+        <section class="section" id="services">
+            <div class="container">
+                <div class="section-title">
+                    <span class="section-kicker">Raqamli xizmatlar</span>
+                    <h2>Elektron xizmatlar</h2>
+                    <p>Kerakli xizmatni tanlang, batafsil ma'lumot oling yoki darhol onlayn murojaat yuboring</p>
+                </div>
+
+                <div class="filter-pills" id="serviceFilterPills" role="tablist" aria-label="Xizmat kategoriyalari"></div>
+                <div class="services-grid" id="servicesGrid"></div>
+            </div>
+        </section>
+
+        <!-- INTERAKTIV TALABA KABINETI -->
+        <section class="section section-tinted" id="utilities">
+            <div class="container">
+                <div class="section-title">
+                    <span class="section-kicker">Interaktiv bo‘lim</span>
+                    <h2>Talaba yordamchi oynasi</h2>
+                    <p>Guruh dars jadvali, akademik natijalar va elektron kutubxonadan tezkor foydalaning</p>
+                </div>
+
+                <div class="utility-tabs" role="tablist">
+                    <button type="button" class="utility-tab active" data-tab="schedule">
+                        <i class="fa-solid fa-calendar-days"></i> Dars jadvali
+                    </button>
+                    <button type="button" class="utility-tab" data-tab="results">
+                        <i class="fa-solid fa-chart-column"></i> Akademik natijalar
+                    </button>
+                    <button type="button" class="utility-tab" data-tab="library">
+                        <i class="fa-solid fa-book-open-reader"></i> Elektron kutubxona
+                    </button>
+                </div>
+
+                <!-- TAB 1: Dars jadvali -->
+                <div class="utility-panel active" id="tab-schedule">
+                    <div class="panel-toolbar">
+                        <div class="toolbar-info">
+                            <h3><i class="fa-solid fa-calendar-week"></i> Haftalik dars jadvali</h3>
+                            <p>Guruhni tanlang va mashg‘ulotlar vaqtini ko‘ring</p>
+                        </div>
+                        <div class="toolbar-controls">
+                            <label for="scheduleGroupSelect" class="sr-only">Guruhni tanlang</label>
+                            <select id="scheduleGroupSelect" class="form-control"></select>
+                        </div>
+                    </div>
+
+                    <div class="table-wrap">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Hafta kuni</th>
+                                    <th>Juftlik</th>
+                                    <th>Vaqti</th>
+                                    <th>Fan nomi</th>
+                                    <th>O‘qituvchi</th>
+                                    <th>Xona</th>
+                                </tr>
+                            </thead>
+                            <tbody id="scheduleTableBody"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- TAB 2: Akademik natijalar -->
+                <div class="utility-panel" id="tab-results" hidden>
+                    <div class="panel-toolbar">
+                        <div class="toolbar-info">
+                            <h3><i class="fa-solid fa-award"></i> Akademik o‘zlashtirish natijalari</h3>
+                            <p>Namuna ma'lumotlar: talaba ID (masalan, <code>ST-250101</code>), ism yoki guruh bo‘yicha qidiring</p>
+                        </div>
+                        <div class="toolbar-controls">
+                            <input type="search" id="resultsSearchInput" class="form-control" placeholder="ID, ism yoki guruh...">
+                            <button type="button" id="resultsSearchBtn" class="btn btn-primary btn-sm">
+                                <i class="fa-solid fa-magnifying-glass"></i> Qidirish
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="table-wrap">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Talaba ID</th>
+                                    <th>F.I.Sh.</th>
+                                    <th>Guruh</th>
+                                    <th>Fan</th>
+                                    <th>Kredit</th>
+                                    <th>Ball</th>
+                                    <th>Baho</th>
+                                </tr>
+                            </thead>
+                            <tbody id="resultsTableBody"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- TAB 3: Elektron kutubxona -->
+                <div class="utility-panel" id="tab-library" hidden>
+                    <div class="panel-toolbar">
+                        <div class="toolbar-info">
+                            <h3><i class="fa-solid fa-book-open"></i> Elektron kutubxona katalogi</h3>
+                            <p>Kitob nomi, muallif yoki yo‘nalish bo‘yicha qidiring</p>
+                        </div>
+                        <div class="toolbar-controls">
+                            <select id="libraryCategorySelect" class="form-control"></select>
+                            <input type="search" id="librarySearchInput" class="form-control" placeholder="Kitob yoki muallif...">
+                            <button type="button" id="librarySearchBtn" class="btn btn-primary btn-sm">
+                                <i class="fa-solid fa-magnifying-glass"></i> Topish
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="books-grid" id="booksGrid"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BIZ HAQIMIZDA -->
+        <section class="section" id="about">
+            <div class="container">
+                <div class="section-title">
+                    <span class="section-kicker">Biz haqimizda</span>
+                    <h2>Raqamli ta'lim sari birgalikda</h2>
+                    <p>Talaba va o‘qituvchilar uchun shaffof, tezkor hamda ishonchli elektron muhit</p>
+                </div>
+
+                <div class="info-grid">
+                    <div class="info-card">
+                        <div class="info-card-icon"><i class="fa-solid fa-bullseye"></i></div>
+                        <h3>Bizning maqsadimiz</h3>
+                        <p>
+                            Ta'lim jarayonlarini bosqichma-bosqich raqamlashtirish, talabalarga qulay onlayn xizmatlar yaratish va kerakli hujjat hamda ma'lumotlarni qisqa fursatda taqdim etish.
+                        </p>
+                    </div>
+                    <div class="info-card info-card-gold">
+                        <div class="info-card-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3>Bizning imkoniyatlar</h3>
+                        <p>
+                            Elektron xizmatlar, dars jadvali, akademik natijalar, elektron kutubxona resurslari, universitet yangiliklari va kuzatiladigan onlayn murojaatlarni yagona portal orqali taqdim etish.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="steps-grid">
+                    <div class="step-item">
+                        <span class="step-num">01</span>
+                        <h4>Xizmatni tanlang</h4>
+                        <p>Ro‘yxatdan kerakli elektron xizmatni ochib, shartlar bilan tanishing.</p>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-num">02</span>
+                        <h4>Ariza yuboring</h4>
+                        <p>Qisqa shaklni to‘ldiring — ma'lumotlar xavfsiz tarzda ro‘yxatga olinadi.</p>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-num">03</span>
+                        <h4>Kuzatuv kodi oling</h4>
+                        <p>Har bir murojaatga noyob <code>OT-2026-XXXXX</code> raqami biriktiriladi.</p>
+                    </div>
+                    <div class="step-item">
+                        <span class="step-num">04</span>
+                        <h4>Holatni tekshiring</h4>
+                        <p>Istalgan vaqtda kodingiz orqali javob holati va izohini ko‘ring.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- YANGILIKLAR -->
+        <section class="section section-tinted" id="news">
+            <div class="container">
+                <div class="section-title">
+                    <span class="section-kicker">Yangiliklar</span>
+                    <h2>Yangiliklar va e'lonlar</h2>
+                    <p>Universitet hayoti va raqamli xizmatlardagi so‘nggi yangiliklar</p>
+                </div>
+
+                <div class="news-grid" id="newsGrid"></div>
+            </div>
+        </section>
+
+        <!-- ALOQA, ONLAYN MUROJAAT VA HOLAT TEKSHIRISH -->
+        <section class="section" id="contact">
+            <div class="container">
+                <div class="section-title">
+                    <span class="section-kicker">Aloqa</span>
+                    <h2>Onlayn murojaat va bog‘lanish</h2>
+                    <p>Xizmat bo‘yicha so‘rov yuboring yoki avvalgi murojaatingiz holatini tekshiring</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-side">
+                        <div class="contact-info-card">
+                            <h3><i class="fa-solid fa-building-columns"></i> Aloqa ma'lumotlari</h3>
+                            <div class="contact-detail">
+                                <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div>
+                                    <span>Manzil</span>
+                                    <strong>Andijon shahri, Oliy ta'lim ko‘chasi, 1-uy</strong>
+                                </div>
+                            </div>
+                            <div class="contact-detail">
+                                <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div>
+                                    <span>Telefon</span>
+                                    <strong>+998 (74) 200-00-00</strong>
+                                </div>
+                            </div>
+                            <div class="contact-detail">
+                                <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div>
+                                    <span>Elektron pochta</span>
+                                    <strong>info@university.uz</strong>
+                                </div>
+                            </div>
+                            <div class="contact-detail">
+                                <div class="contact-icon"><i class="fa-solid fa-clock"></i></div>
+                                <div>
+                                    <span>Ish vaqti</span>
+                                    <strong>Dushanba – Juma: 09:00 – 18:00</strong>
+                                    <small>Shanba – Yakshanba: dam olish kunlari</small>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="track-card">
+                            <h3><i class="fa-solid fa-magnifying-glass"></i> Murojaat holatini tekshirish</h3>
+                            <p>Ariza yuborilganda berilgan raqamni kiriting (masalan: <code>OT-2026-12345</code>)</p>
+                            <form id="trackForm" class="track-form">
+                                <input type="text" id="trackCodeInput" class="form-control" placeholder="OT-2026-XXXXX" maxlength="20" required>
+                                <button type="submit" class="btn btn-primary btn-sm">Tekshirish</button>
+                            </form>
+                            <div id="trackResult" class="track-result" hidden></div>
+                        </div>
+                    </div>
+
+                    <div class="form-card">
+                        <h3><i class="fa-solid fa-paper-plane"></i> Onlayn murojaat yuborish</h3>
+                        <p class="form-subtitle">
+                            GitHub Pages demo rejimi: yuborilgan arizalar brauzerda (<code>localStorage</code>) saqlanadi. To‘liq PHP OOP + MySQL + Admin panel versiyasi XAMPP muhitida ishlaydi.
+                        </p>
+
+                        <div id="requestFeedback" class="feedback-banner" role="alert" hidden></div>
+
+                        <form id="requestForm" novalidate>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="reqFullName">F.I.Sh. <span class="req">*</span></label>
+                                    <input type="text" id="reqFullName" class="form-control" placeholder="Masalan: Ibragimova Mubinaxon" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="reqPhone">Telefon raqami <span class="req">*</span></label>
+                                    <input type="tel" id="reqPhone" class="form-control" placeholder="+998 90 123 45 67" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="reqStudentId">Talaba ID (ixtiyoriy)</label>
+                                    <input type="text" id="reqStudentId" class="form-control" placeholder="ST-250101">
+                                </div>
+                                <div class="form-group">
+                                    <label for="reqGroup">Guruh nomi (ixtiyoriy)</label>
+                                    <input type="text" id="reqGroup" class="form-control" placeholder="KI25-01">
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="reqService">Elektron xizmat turi <span class="req">*</span></label>
+                                    <select id="reqService" class="form-control" required></select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="reqEmail">Email (ixtiyoriy)</label>
+                                    <input type="email" id="reqEmail" class="form-control" placeholder="talaba@university.uz">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="reqMessage">Murojaat mazmuni</label>
+                                <textarea id="reqMessage" rows="4" class="form-control" placeholder="Murojaat, savol yoki ma'lumotnoma maqsadini qisqacha yozing..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block" id="requestSubmitBtn">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span>Murojaatni yuborish</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand-col">
+                    <div class="logo footer-logo">
+                        <div class="logo-icon">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <div class="logo-text">
+                            <strong>OLIY TA'LIM</strong>
+                            <span>ELEKTRON XIZMATLAR PORTALI</span>
+                        </div>
+                    </div>
+                    <p class="footer-desc">
+                        Talabalar, professor-o‘qituvchilar va abituriyentlar uchun raqamli ta'lim xizmatlari, dars jadvali, elektron kutubxona va onlayn murojaat tizimi.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Tezkor havolalar</h4>
+                    <ul>
+                        <li><a href="#home">Bosh sahifa</a></li>
+                        <li><a href="#services">Elektron xizmatlar</a></li>
+                        <li><a href="#utilities">Dars jadvali va kutubxona</a></li>
+                        <li><a href="#about">Biz haqimizda</a></li>
+                        <li><a href="#news">Yangiliklar</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Xizmatlar</h4>
+                    <ul>
+                        <li><a href="#services">Ma'lumotnoma olish</a></li>
+                        <li><a href="#utilities">Akademik natijalar</a></li>
+                        <li><a href="#services">Kontrakt to‘lovi</a></li>
+                        <li><a href="#contact">Onlayn murojaat</a></li>
+                        <li><a href="https://github.com/ibragimovamubina535-byte/Mubina-Ibragimova" target="_blank" rel="noopener noreferrer">Manba kodi (GitHub)</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Bog‘lanish</h4>
+                    <ul class="footer-contact-list">
+                        <li><i class="fa-solid fa-location-dot"></i> <span>Andijon shahri, Oliy ta'lim ko‘chasi, 1-uy</span></li>
+                        <li><i class="fa-solid fa-phone"></i> <span>+998 (74) 200-00-00</span></li>
+                        <li><i class="fa-solid fa-envelope"></i> <span>info@university.uz</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Oliy ta'lim muassasasi — Elektron xizmatlar portali | Barcha huquqlar himoyalangan.</p>
+                <p class="footer-tech">Mubina Ibragimova • Mustaqil ish loyihasi</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Xizmat / Yangilik tafsilotlari modali (safe DOM) -->
+    <div class="modal-backdrop" id="serviceModal" hidden>
+        <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="serviceModalTitle">
+            <button class="modal-close" type="button" id="serviceModalClose" aria-label="Yopish">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="modal-head">
+                <div class="modal-icon">
+                    <i class="fa-solid fa-file-lines" id="serviceModalIcon"></i>
+                </div>
+                <div>
+                    <span class="modal-badge" id="serviceModalCategory">Hujjatlar</span>
+                    <h3 id="serviceModalTitle">Xizmat nomi</h3>
+                </div>
+            </div>
+            <p class="modal-desc" id="serviceModalDesc"></p>
+
+            <div class="modal-meta-grid" id="serviceModalMeta">
+                <div class="modal-meta-item">
+                    <span><i class="fa-regular fa-clock"></i> Muddat</span>
+                    <strong id="serviceModalTime">1 ish kuni</strong>
+                </div>
+                <div class="modal-meta-item">
+                    <span><i class="fa-solid fa-wallet"></i> To‘lov</span>
+                    <strong id="serviceModalFee">Bepul</strong>
+                </div>
+            </div>
+
+            <div class="modal-docs-box" id="serviceModalDocsBox">
+                <h4><i class="fa-solid fa-list-check"></i> Kerakli ma'lumotlar / hujjatlar</h4>
+                <ul id="serviceModalDocs"></ul>
+            </div>
+
+            <div class="modal-actions">
+                <button type="button" class="btn btn-primary" id="serviceModalApplyBtn">
+                    <i class="fa-solid fa-paper-plane"></i> Shu xizmat bo‘yicha murojaat yuborish
+                </button>
+                <button type="button" class="btn btn-outline" id="serviceModalDismissBtn">Yopish</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            'use strict';
+
+            const STORAGE_KEY = 'oliy_talim_demo_requests_v1';
+
+            const SERVICES = [
+                {
+                    id: 1,
+                    title: "Ma'lumotnoma olish",
+                    category: "Hujjatlar",
+                    icon: "fa-file-lines",
+                    short_desc: "Talabalik haqida QR-kodli rasmiy ma'lumotnomani onlayn tarzda buyurtma qilish.",
+                    full_desc: "Mazkur xizmat orqali talabalar o‘qish joyidan ma'lumotnoma, harbiy komissariat, ish joyi yoki stipendiya uchun rasmiy hujjatni elektron shaklda so‘rashlari mumkin. Tayyor hujjat tekshirish kodi bilan taqdim etiladi.",
+                    required_docs: ["Talaba ID raqami", "Guruh nomi va telefon raqami", "Ma'lumotnoma taqdim etiladigan joy"],
+                    processing_time: "1 ish kuni",
+                    fee_info: "Bepul"
+                },
+                {
+                    id: 2,
+                    title: "Dars jadvali",
+                    category: "Ta'lim",
+                    icon: "fa-calendar-days",
+                    short_desc: "Guruhlar bo‘yicha haftalik dars jadvali, fanlar, o‘qituvchilar va auditoriya raqamlari.",
+                    full_desc: "Kunduzgi va sirtqi ta'lim guruhlari uchun yangilangan haftalik dars jadvallari. Jadvaldagi o‘zgarishlar bo‘yicha dekanatga bevosita shu portal orqali murojaat yuborish mumkin.",
+                    required_docs: ["Guruh nomini tanlash kifoya"],
+                    processing_time: "Onlayn (darhol)",
+                    fee_info: "Bepul"
+                },
+                {
+                    id: 3,
+                    title: "Akademik natijalar",
+                    category: "Ta'lim",
+                    icon: "fa-chart-column",
+                    short_desc: "Fanlar kesimida kreditlar, oraliq va yakuniy nazorat ballari hamda reyting ko‘rsatkichlari.",
+                    full_desc: "Talabalarning semestr davomidagi o‘zlashtirish natijalari, fan kreditlari va GPA hisobini kuzatish imkoniyati. Agar baho yuzasidan apellyatsiya yoki aniqlashtirish zarur bo‘lsa, onlayn so‘rov yuboring.",
+                    required_docs: ["Talaba ID raqami", "Semestr va fan nomi (murojaat uchun)"],
+                    processing_time: "1–2 ish kuni",
+                    fee_info: "Bepul"
+                },
+                {
+                    id: 4,
+                    title: "Kontrakt to'lovi",
+                    category: "Moliya",
+                    icon: "fa-credit-card",
+                    short_desc: "To‘lov-kontrakt shartnomasi, rekvizitlar, to‘lov muddati va soliq imtiyozlari haqida.",
+                    full_desc: "Yillik va yarim yillik kontrakt shartnomasini olish, to‘lov chekini tasdiqlash, qayta hisob-kitob yoki bo‘lib to‘lash jadvali bo‘yicha buxgalteriyaga elektron ariza yuborish xizmati.",
+                    required_docs: ["Pasport / JShShIR ma'lumotlari", "To‘lov kvitansiyasi (agar to‘langan bo‘lsa)", "Guruh va yo‘nalish nomi"],
+                    processing_time: "1–3 ish kuni",
+                    fee_info: "Bepul (ariza)"
+                },
+                {
+                    id: 5,
+                    title: "Elektron kutubxona",
+                    category: "Kutubxona",
+                    icon: "fa-book-open-reader",
+                    short_desc: "Darsliklar, o‘quv qo‘llanmalar, ma'ruza matnlari va ilmiy maqolalar elektron bazasi.",
+                    full_desc: "Axborot-resurs markazi fondidagi raqamli kitoblar va metodik qo‘llanmalardan tezkor foydalanish. Kerakli adabiyot katalogda bo‘lmasa, uni buyurtma qilish uchun onlayn murojaat qoldiring.",
+                    required_docs: ["Qidiruv uchun kitob nomi yoki muallifi"],
+                    processing_time: "Onlayn (darhol)",
+                    fee_info: "Bepul"
+                },
+                {
+                    id: 6,
+                    title: "Onlayn murojaat",
+                    category: "Murojaat",
+                    icon: "fa-pen-to-square",
+                    short_desc: "Rektorat, dekanat yoki bo‘limlarga ariza, taklif va shikoyatlarni elektron yuborish.",
+                    full_desc: "Barcha murojaatlar yagona ro‘yxatga olish raqami (OT-2026-XXXXX) bilan saqlanadi. Talaba istalgan vaqtda ushbu kod orqali murojaatning ko‘rib chiqilish holatini tekshirishi mumkin.",
+                    required_docs: ["F.I.Sh. va aloqa raqami", "Murojaat mazmuni"],
+                    processing_time: "3 ish kunigacha",
+                    fee_info: "Bepul"
+                }
+            ];
+
+            const SCHEDULES = [
+                { group_name: "KI25-01", day_of_week: "Dushanba", lesson_pair: 1, time_range: "08:30 – 09:50", subject_name: "Obyektga yo‘naltirilgan dasturlash (C++)", teacher_name: "D. Karimov", room: "B-204" },
+                { group_name: "KI25-01", day_of_week: "Dushanba", lesson_pair: 2, time_range: "10:00 – 11:20", subject_name: "Web dasturlash texnologiyalari", teacher_name: "M. Toshmatova", room: "IT-Lab 3" },
+                { group_name: "KI25-01", day_of_week: "Dushanba", lesson_pair: 3, time_range: "11:30 – 12:50", subject_name: "Ma'lumotlar bazasi (MySQL)", teacher_name: "S. Raximov", room: "B-310" },
+                { group_name: "KI25-01", day_of_week: "Seshanba", lesson_pair: 1, time_range: "08:30 – 09:50", subject_name: "Oliy matematika", teacher_name: "N. Yusupova", room: "A-108" },
+                { group_name: "KI25-01", day_of_week: "Seshanba", lesson_pair: 2, time_range: "10:00 – 11:20", subject_name: "Kompyuter tarmoqlari", teacher_name: "B. Qodirov", room: "IT-Lab 1" },
+                { group_name: "KI25-01", day_of_week: "Chorshanba", lesson_pair: 1, time_range: "08:30 – 09:50", subject_name: "Web dasturlash (Amaliyot)", teacher_name: "M. Toshmatova", room: "IT-Lab 3" },
+                { group_name: "KI25-01", day_of_week: "Payshanba", lesson_pair: 2, time_range: "10:00 – 11:20", subject_name: "Dasturiy injiniring asoslari", teacher_name: "A. Sobirov", room: "B-201" },
+                { group_name: "KI25-01", day_of_week: "Juma", lesson_pair: 1, time_range: "08:30 – 09:50", subject_name: "Ingliz tili (Texnik)", teacher_name: "G. Xasanova", room: "C-105" },
+                { group_name: "AT25-02", day_of_week: "Dushanba", lesson_pair: 1, time_range: "08:30 – 09:50", subject_name: "Algoritmlar va ma'lumotlar tuzilmasi", teacher_name: "O. Ergashev", room: "A-202" },
+                { group_name: "AT25-02", day_of_week: "Dushanba", lesson_pair: 2, time_range: "10:00 – 11:20", subject_name: "Python dasturlash asoslari", teacher_name: "Z. Muminova", room: "IT-Lab 2" },
+                { group_name: "AT25-02", day_of_week: "Seshanba", lesson_pair: 1, time_range: "08:30 – 09:50", subject_name: "Axborot xavfsizligi asoslari", teacher_name: "R. Tursunov", room: "B-305" },
+                { group_name: "AT25-02", day_of_week: "Chorshanba", lesson_pair: 2, time_range: "10:00 – 11:20", subject_name: "Ma'lumotlar bazasi (SQL)", teacher_name: "S. Raximov", room: "IT-Lab 4" },
+                { group_name: "AT25-02", day_of_week: "Payshanba", lesson_pair: 1, time_range: "08:30 – 09:50", subject_name: "Operatsion tizimlar (Linux)", teacher_name: "B. Qodirov", room: "IT-Lab 1" },
+                { group_name: "DM24-01", day_of_week: "Dushanba", lesson_pair: 2, time_range: "10:00 – 11:20", subject_name: "Sun'iy intellekt asoslari", teacher_name: "D. Karimov", room: "B-401" },
+                { group_name: "DM24-01", day_of_week: "Seshanba", lesson_pair: 2, time_range: "10:00 – 11:20", subject_name: "PHP OOP va MVC arxitektura", teacher_name: "M. Toshmatova", room: "IT-Lab 3" },
+                { group_name: "DM24-01", day_of_week: "Chorshanba", lesson_pair: 1, time_range: "08:30 – 09:50", subject_name: "Frontend (HTML/CSS/JS)", teacher_name: "U. Aliyev", room: "IT-Lab 2" },
+                { group_name: "DM24-01", day_of_week: "Juma", lesson_pair: 2, time_range: "10:00 – 11:20", subject_name: "Loyihalarni boshqarish (Agile)", teacher_name: "A. Sobirov", room: "B-205" }
+            ];
+
+            const RESULTS = [
+                { student_code: "ST-250101", student_name: "Mubinaxon Ibragimova", group_name: "KI25-01", subject_name: "Obyektga yo‘naltirilgan dasturlash", credits: 6, score: 94, grade_label: "5 (A'lo)" },
+                { student_code: "ST-250101", student_name: "Mubinaxon Ibragimova", group_name: "KI25-01", subject_name: "Web dasturlash texnologiyalari", credits: 4, score: 91, grade_label: "5 (A'lo)" },
+                { student_code: "ST-250101", student_name: "Mubinaxon Ibragimova", group_name: "KI25-01", subject_name: "Ma'lumotlar bazasi (MySQL)", credits: 4, score: 88, grade_label: "4 (Yaxshi)" },
+                { student_code: "ST-250102", student_name: "Azizbek Karimov", group_name: "KI25-01", subject_name: "Obyektga yo‘naltirilgan dasturlash", credits: 6, score: 84, grade_label: "4 (Yaxshi)" },
+                { student_code: "ST-250102", student_name: "Azizbek Karimov", group_name: "KI25-01", subject_name: "Web dasturlash texnologiyalari", credits: 4, score: 90, grade_label: "5 (A'lo)" },
+                { student_code: "ST-250201", student_name: "Dilnoza Xamidova", group_name: "AT25-02", subject_name: "Python dasturlash asoslari", credits: 5, score: 95, grade_label: "5 (A'lo)" },
+                { student_code: "ST-250201", student_name: "Dilnoza Xamidova", group_name: "AT25-02", subject_name: "Axborot xavfsizligi asoslari", credits: 4, score: 86, grade_label: "4 (Yaxshi)" },
+                { student_code: "ST-240105", student_name: "Javohir Rustamov", group_name: "DM24-01", subject_name: "PHP OOP va MVC arxitektura", credits: 5, score: 92, grade_label: "5 (A'lo)" }
+            ];
+
+            const BOOKS = [
+                { title: "Zamonaviy C++ va OYD asoslari", author: "A. N. Vasilyev", category: "Dasturlash", pub_year: 2024, pages: 480, file_format: "PDF", description: "Sinflar, vorislik, polimorfizm va shablonlar bo‘yicha amaliy qo‘llanma." },
+                { title: "PHP 8 va MySQL: Web ilovalar yaratish", author: "M. Toshmatova", category: "Web dasturlash", pub_year: 2026, pages: 312, file_format: "PDF", description: "PDO, OOP, xavfsizlik (CSRF/XSS) va CRUD loyihalari misollari bilan." },
+                { title: "Ma'lumotlar bazasi nazariyasi", author: "S. Raximov", category: "Ma'lumotlar bazasi", pub_year: 2025, pages: 264, file_format: "PDF", description: "Relyatsion modellar, normalizatsiya va SQL so‘rovlarini optimallashtirish." },
+                { title: "HTML5, CSS3 va JavaScript asoslari", author: "U. Aliyev", category: "Web dasturlash", pub_year: 2025, pages: 290, file_format: "PDF", description: "Moslashuvchan dizayn, Grid/Flexbox va xavfsiz DOM bilan ishlash." },
+                { title: "Algoritmlar va murakkablik tahlili", author: "T. Kormen (moslashtirilgan)", category: "Algoritmlar", pub_year: 2023, pages: 520, file_format: "PDF", description: "Saralash, graf va dinamik dasturlash algoritmlari bo‘yicha darslik." },
+                { title: "Axborot xavfsizligi amaliyoti", author: "R. Tursunov", category: "Xavfsizlik", pub_year: 2026, pages: 228, file_format: "PDF", description: "Web ilovalarni SQL Injection, XSS va CSRF hujumlaridan himoyalash." }
+            ];
+
+            const NEWS = [
+                {
+                    title: "Yangi o‘quv semestri uchun dars jadvali tasdiqlandi",
+                    category: "TA'LIM",
+                    date: "20-dekabr, 2026",
+                    excerpt: "2026–2027 o‘quv yilining bahorgi semestri uchun barcha guruhlarning haftalik dars jadvallari portalga joylashtirildi.",
+                    content: "Hurmatli talabalar! Yangi o‘quv semestri uchun tasdiqlangan dars jadvallarini portalning \"Dars jadvali\" bo‘limida guruhingiz nomini tanlab ko‘rishingiz mumkin. Agar auditoriya yoki fan vaqtlari bo‘yicha savollaringiz bo‘lsa, onlayn murojaat shakli orqali dekanatga xabar qoldiring."
+                },
+                {
+                    title: "Talabalik ma'lumotnomasini olish endi to‘liq onlayn",
+                    category: "E'LON",
+                    date: "16-dekabr, 2026",
+                    excerpt: "O‘qish joyidan ma'lumotnoma olish uchun navbatda turish shart emas — arizangizga maxsus kuzatuv kodi beriladi.",
+                    content: "Universitetning raqamlashtirish dasturi doirasida \"Ma'lumotnoma olish\" xizmati elektron shaklga o‘tkazildi. Endi siz portal orqali so‘rov yuborib, 1 ish kuni ichida javob holatini OT-2026-XXXXX kodi yordamida tekshirishingiz mumkin. Xizmat barcha talabalar uchun bepul taqdim etiladi."
+                },
+                {
+                    title: "Elektron kutubxonaga 120 dan ortiq yangi o‘quv qo‘llanma qo‘shildi",
+                    category: "KUTUBXONA",
+                    date: "10-dekabr, 2026",
+                    excerpt: "Dasturlash, ma'lumotlar bazasi, sun'iy intellekt va matematika yo‘nalishlaridagi yangi PDF resurslar joylandi.",
+                    content: "Axborot-resurs markazi tomonidan zamonaviy C++, PHP, MySQL, web-dasturlash va tizimli tahlil fanlariga oid yangi adabiyotlar elektron katalogga kiritildi. \"Elektron kutubxona\" bo‘limidan muallif yoki fan nomi bo‘yicha tezkor qidirish imkoniyati ishga tushirildi."
+                },
+                {
+                    title: "Kontrakt to‘lovlarini amalga oshirish va soliq imtiyozi tartibi",
+                    category: "MOLIYA",
+                    date: "3-dekabr, 2026",
+                    excerpt: "To‘lov-kontrakt shartnomasi muddatlari va daromad solig‘i imtiyozidan foydalanish bo‘yicha qisqacha yo‘riqnoma.",
+                    content: "To‘lov-kontrakt asosida tahsil olayotgan talabalar va ularning ota-onalari kontrakt summasini bank ilovalari orqali bo‘lib-bo‘lib to‘lashlari mumkin. Shartnoma nusxasini olish yoki to‘lov holatini tekshirish uchun portalning \"Kontrakt to‘lovi\" xizmatidan foydalaning."
+                }
+            ];
+
+            /* ---------- Helpers ---------- */
+            function loadSavedRequests() {
+                try {
+                    const raw = localStorage.getItem(STORAGE_KEY);
+                    const parsed = raw ? JSON.parse(raw) : [];
+                    return Array.isArray(parsed) ? parsed : [];
+                } catch (e) {
+                    return [];
+                }
+            }
+
+            function saveRequests(list) {
+                try {
+                    localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+                } catch (e) {
+                    // ignore storage quota errors
+                }
+            }
+
+            function normalizePhone(raw) {
+                const trimmed = String(raw || '').trim();
+                if (!trimmed || !/^\+?[\d\s().-]+$/.test(trimmed)) return null;
+                let digits = trimmed.replace(/\D+/g, '');
+                if (digits.length === 9) digits = '998' + digits;
+                if (digits.length !== 12 || !digits.startsWith('998')) return null;
+                return '+998 ' + digits.slice(3, 5) + ' ' + digits.slice(5, 8) + ' ' + digits.slice(8, 10) + ' ' + digits.slice(10, 12);
+            }
+
+            function maskName(name) {
+                return String(name || '').trim().split(/\s+/).filter(Boolean).map(function (p) {
+                    return p.length <= 2 ? p : p.slice(0, 2) + '*'.repeat(Math.min(4, p.length - 2));
+                }).join(' ');
+            }
+
+            function createEmptyRow(colSpan, text) {
+                const tr = document.createElement('tr');
+                const td = document.createElement('td');
+                td.colSpan = colSpan;
+                td.className = 'empty-cell';
+                td.textContent = text;
+                tr.appendChild(td);
+                return tr;
+            }
+
+            /* ---------- Header & mobile nav ---------- */
+            const header = document.getElementById('mainHeader');
+            const menuToggle = document.getElementById('menuToggle');
+            const toggleIcon = document.getElementById('toggleIcon');
+            const navLinks = document.getElementById('navLinks');
+
+            window.addEventListener('scroll', function () {
+                if (header) header.classList.toggle('scrolled', window.scrollY > 10);
+            });
+
+            if (menuToggle && navLinks) {
+                menuToggle.addEventListener('click', function () {
+                    const isOpen = navLinks.classList.toggle('open');
+                    menuToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+                    if (toggleIcon) toggleIcon.className = isOpen ? 'fa-solid fa-xmark' : 'fa-solid fa-bars';
+                });
+                navLinks.querySelectorAll('a').forEach(function (a) {
+                    a.addEventListener('click', function () {
+                        navLinks.classList.remove('open');
+                        menuToggle.setAttribute('aria-expanded', 'false');
+                        if (toggleIcon) toggleIcon.className = 'fa-solid fa-bars';
+                    });
+                });
+            }
+
+            /* ---------- Modal (shared for service & news) ---------- */
+            const modal = document.getElementById('serviceModal');
+            const modalClose = document.getElementById('serviceModalClose');
+            const modalDismiss = document.getElementById('serviceModalDismissBtn');
+            const modalApplyBtn = document.getElementById('serviceModalApplyBtn');
+            const modalIcon = document.getElementById('serviceModalIcon');
+            const modalCategory = document.getElementById('serviceModalCategory');
+            const modalTitle = document.getElementById('serviceModalTitle');
+            const modalDesc = document.getElementById('serviceModalDesc');
+            const modalMeta = document.getElementById('serviceModalMeta');
+            const modalDocsBox = document.getElementById('serviceModalDocsBox');
+            const modalTime = document.getElementById('serviceModalTime');
+            const modalFee = document.getElementById('serviceModalFee');
+            const modalDocs = document.getElementById('serviceModalDocs');
+            const reqServiceSelect = document.getElementById('reqService');
+            let activeServiceId = null;
+
+            function openServiceModal(svc) {
+                activeServiceId = svc.id;
+                modalIcon.className = 'fa-solid ' + svc.icon;
+                modalCategory.textContent = svc.category;
+                modalTitle.textContent = svc.title;
+                modalDesc.textContent = svc.full_desc;
+                modalTime.textContent = svc.processing_time;
+                modalFee.textContent = svc.fee_info;
+                modalMeta.hidden = false;
+                modalDocsBox.hidden = false;
+                modalApplyBtn.hidden = false;
+                modalDocs.replaceChildren.apply(modalDocs, svc.required_docs.map(function (line) {
+                    const li = document.createElement('li');
+                    li.textContent = line;
+                    return li;
+                }));
+                modal.hidden = false;
+                document.body.style.overflow = 'hidden';
+            }
+
+            function openNewsModal(item) {
+                activeServiceId = null;
+                modalIcon.className = 'fa-solid fa-newspaper';
+                modalCategory.textContent = item.category + ' • ' + item.date;
+                modalTitle.textContent = item.title;
+                modalDesc.textContent = item.content;
+                modalMeta.hidden = true;
+                modalDocsBox.hidden = true;
+                modalApplyBtn.hidden = true;
+                modal.hidden = false;
+                document.body.style.overflow = 'hidden';
+            }
+
+            function closeModal() {
+                modal.hidden = true;
+                document.body.style.overflow = '';
+            }
+
+            modalClose.addEventListener('click', closeModal);
+            modalDismiss.addEventListener('click', closeModal);
+            modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
+            document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !modal.hidden) closeModal(); });
+            modalApplyBtn.addEventListener('click', function () {
+                if (activeServiceId) reqServiceSelect.value = String(activeServiceId);
+                closeModal();
+                document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+            });
+
+            /* ---------- Render Services & Filters ---------- */
+            const pillsEl = document.getElementById('serviceFilterPills');
+            const servicesGrid = document.getElementById('servicesGrid');
+            const categories = ['all'];
+            SERVICES.forEach(function (s) {
+                if (categories.indexOf(s.category) === -1) categories.push(s.category);
+            });
+
+            function renderServices(filterCat) {
+                const list = filterCat === 'all' ? SERVICES : SERVICES.filter(function (s) { return s.category === filterCat; });
+                servicesGrid.replaceChildren.apply(servicesGrid, list.map(function (svc) {
+                    const card = document.createElement('article');
+                    card.className = 'service-card';
+
+                    const top = document.createElement('div');
+                    top.className = 'service-card-top';
+                    const iconWrap = document.createElement('div');
+                    iconWrap.className = 'service-icon';
+                    const ic = document.createElement('i');
+                    ic.className = 'fa-solid ' + svc.icon;
+                    iconWrap.appendChild(ic);
+                    const tag = document.createElement('span');
+                    tag.className = 'service-tag';
+                    tag.textContent = svc.category;
+                    top.append(iconWrap, tag);
+
+                    const h3 = document.createElement('h3');
+                    h3.textContent = svc.title;
+                    const p = document.createElement('p');
+                    p.textContent = svc.short_desc;
+
+                    const meta = document.createElement('div');
+                    meta.className = 'service-meta';
+                    const s1 = document.createElement('span');
+                    const i1 = document.createElement('i');
+                    i1.className = 'fa-regular fa-clock';
+                    s1.append(i1, document.createTextNode(' ' + svc.processing_time));
+                    const s2 = document.createElement('span');
+                    const i2 = document.createElement('i');
+                    i2.className = 'fa-solid fa-check-circle';
+                    s2.append(i2, document.createTextNode(' ' + svc.fee_info));
+                    meta.append(s1, s2);
+
+                    const btn = document.createElement('button');
+                    btn.type = 'button';
+                    btn.className = 'service-link-btn';
+                    const bt = document.createElement('span');
+                    bt.textContent = "Batafsil ma'lumot";
+                    const ba = document.createElement('i');
+                    ba.className = 'fa-solid fa-arrow-right';
+                    btn.append(bt, ba);
+                    btn.addEventListener('click', function () { openServiceModal(svc); });
+
+                    card.append(top, h3, p, meta, btn);
+                    return card;
+                }));
+            }
+
+            pillsEl.replaceChildren.apply(pillsEl, categories.map(function (cat) {
+                const b = document.createElement('button');
+                b.type = 'button';
+                b.className = 'pill' + (cat === 'all' ? ' active' : '');
+                b.textContent = cat === 'all' ? 'Barchasi' : cat;
+                b.addEventListener('click', function () {
+                    pillsEl.querySelectorAll('.pill').forEach(function (p) { p.classList.remove('active'); });
+                    b.classList.add('active');
+                    renderServices(cat);
+                });
+                return b;
+            }));
+            renderServices('all');
+
+            // Populate service select dropdown
+            const defOpt = document.createElement('option');
+            defOpt.value = '';
+            defOpt.textContent = '— Xizmatni tanlang —';
+            reqServiceSelect.appendChild(defOpt);
+            SERVICES.forEach(function (s) {
+                const opt = document.createElement('option');
+                opt.value = String(s.id);
+                opt.textContent = s.title;
+                reqServiceSelect.appendChild(opt);
+            });
+
+            /* ---------- Tabs ---------- */
+            const tabs = document.querySelectorAll('.utility-tab');
+            const panels = {
+                schedule: document.getElementById('tab-schedule'),
+                results: document.getElementById('tab-results'),
+                library: document.getElementById('tab-library')
+            };
+            tabs.forEach(function (tab) {
+                tab.addEventListener('click', function () {
+                    const target = tab.getAttribute('data-tab');
+                    tabs.forEach(function (t) { t.classList.remove('active'); });
+                    tab.classList.add('active');
+                    Object.keys(panels).forEach(function (k) {
+                        panels[k].hidden = k !== target;
+                        panels[k].classList.toggle('active', k === target);
+                    });
+                });
+            });
+
+            /* ---------- Schedules ---------- */
+            const groupSelect = document.getElementById('scheduleGroupSelect');
+            const scheduleBody = document.getElementById('scheduleTableBody');
+            const groups = [];
+            SCHEDULES.forEach(function (r) { if (groups.indexOf(r.group_name) === -1) groups.push(r.group_name); });
+            groups.forEach(function (g) {
+                const opt = document.createElement('option');
+                opt.value = g;
+                opt.textContent = 'Guruh: ' + g;
+                groupSelect.appendChild(opt);
+            });
+
+            function renderSchedules(groupName) {
+                const rows = SCHEDULES.filter(function (r) { return r.group_name === groupName; });
+                if (rows.length === 0) {
+                    scheduleBody.replaceChildren(createEmptyRow(6, 'Dars jadvali topilmadi.'));
+                    return;
+                }
+                scheduleBody.replaceChildren.apply(scheduleBody, rows.map(function (row) {
+                    const tr = document.createElement('tr');
+                    const td1 = document.createElement('td');
+                    const d = document.createElement('span');
+                    d.className = 'day-badge';
+                    d.textContent = row.day_of_week;
+                    td1.appendChild(d);
+                    const td2 = document.createElement('td');
+                    td2.textContent = row.lesson_pair + '-juftlik';
+                    const td3 = document.createElement('td');
+                    td3.textContent = row.time_range;
+                    const td4 = document.createElement('td');
+                    const st = document.createElement('strong');
+                    st.textContent = row.subject_name;
+                    td4.appendChild(st);
+                    const td5 = document.createElement('td');
+                    td5.textContent = row.teacher_name;
+                    const td6 = document.createElement('td');
+                    const rm = document.createElement('span');
+                    rm.className = 'room-badge';
+                    rm.textContent = row.room;
+                    td6.appendChild(rm);
+                    tr.append(td1, td2, td3, td4, td5, td6);
+                    return tr;
+                }));
+            }
+            groupSelect.addEventListener('change', function () { renderSchedules(groupSelect.value); });
+            renderSchedules(groups[0]);
+
+            /* ---------- Academic Results ---------- */
+            const resultsInput = document.getElementById('resultsSearchInput');
+            const resultsBtn = document.getElementById('resultsSearchBtn');
+            const resultsBody = document.getElementById('resultsTableBody');
+
+            function renderResults(query) {
+                const q = String(query || '').trim().toLowerCase();
+                const rows = q ? RESULTS.filter(function (r) {
+                    return (r.student_code + ' ' + r.student_name + ' ' + r.group_name + ' ' + r.subject_name).toLowerCase().indexOf(q) !== -1;
+                }) : RESULTS;
+                if (rows.length === 0) {
+                    resultsBody.replaceChildren(createEmptyRow(7, 'Mos natijalar topilmadi.'));
+                    return;
+                }
+                resultsBody.replaceChildren.apply(resultsBody, rows.map(function (item) {
+                    const tr = document.createElement('tr');
+                    const tdCode = document.createElement('td');
+                    const code = document.createElement('code');
+                    code.textContent = item.student_code;
+                    tdCode.appendChild(code);
+                    const tdName = document.createElement('td');
+                    const ns = document.createElement('strong');
+                    ns.textContent = item.student_name;
+                    tdName.appendChild(ns);
+                    const tdG = document.createElement('td');
+                    tdG.textContent = item.group_name;
+                    const tdSub = document.createElement('td');
+                    tdSub.textContent = item.subject_name;
+                    const tdCr = document.createElement('td');
+                    tdCr.textContent = String(item.credits);
+                    const tdSc = document.createElement('td');
+                    const ss = document.createElement('strong');
+                    ss.textContent = String(item.score);
+                    tdSc.append(ss, document.createTextNode(' / 100'));
+                    const tdGr = document.createElement('td');
+                    const gb = document.createElement('span');
+                    gb.className = 'grade-badge ' + (item.score >= 90 ? 'grade-high' : 'grade-good');
+                    gb.textContent = item.grade_label;
+                    tdGr.appendChild(gb);
+                    tr.append(tdCode, tdName, tdG, tdSub, tdCr, tdSc, tdGr);
+                    return tr;
+                }));
+            }
+            resultsBtn.addEventListener('click', function () { renderResults(resultsInput.value); });
+            resultsInput.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); renderResults(resultsInput.value); } });
+            renderResults('');
+
+            /* ---------- Library ---------- */
+            const libCat = document.getElementById('libraryCategorySelect');
+            const libInput = document.getElementById('librarySearchInput');
+            const libBtn = document.getElementById('librarySearchBtn');
+            const booksGrid = document.getElementById('booksGrid');
+            const bookCats = ['Barchasi'];
+            BOOKS.forEach(function (b) { if (bookCats.indexOf(b.category) === -1) bookCats.push(b.category); });
+            bookCats.forEach(function (c) {
+                const opt = document.createElement('option');
+                opt.value = c;
+                opt.textContent = c === 'Barchasi' ? 'Barcha yo‘nalishlar' : c;
+                libCat.appendChild(opt);
+            });
+
+            function renderBooks() {
+                const cat = libCat.value;
+                const q = libInput.value.trim().toLowerCase();
+                const list = BOOKS.filter(function (b) {
+                    const catOk = cat === 'Barchasi' || b.category === cat;
+                    const qOk = !q || (b.title + ' ' + b.author + ' ' + b.category).toLowerCase().indexOf(q) !== -1;
+                    return catOk && qOk;
+                });
+                if (list.length === 0) {
+                    const p = document.createElement('p');
+                    p.className = 'empty-cell';
+                    p.textContent = 'Mos adabiyotlar topilmadi.';
+                    booksGrid.replaceChildren(p);
+                    return;
+                }
+                booksGrid.replaceChildren.apply(booksGrid, list.map(function (book) {
+                    const card = document.createElement('article');
+                    card.className = 'book-card';
+                    const cover = document.createElement('div');
+                    cover.className = 'book-cover';
+                    const bi = document.createElement('i');
+                    bi.className = 'fa-solid fa-book';
+                    const bf = document.createElement('span');
+                    bf.textContent = book.file_format;
+                    cover.append(bi, bf);
+                    const body = document.createElement('div');
+                    body.className = 'book-body';
+                    const bc = document.createElement('span');
+                    bc.className = 'book-cat';
+                    bc.textContent = book.category;
+                    const h4 = document.createElement('h4');
+                    h4.textContent = book.title;
+                    const au = document.createElement('p');
+                    au.className = 'book-author';
+                    const ai = document.createElement('i');
+                    ai.className = 'fa-solid fa-user-pen';
+                    au.append(ai, document.createTextNode(' ' + book.author));
+                    const ds = document.createElement('p');
+                    ds.className = 'book-desc';
+                    ds.textContent = book.description;
+                    const bm = document.createElement('div');
+                    bm.className = 'book-meta';
+                    const yr = document.createElement('span');
+                    yr.textContent = book.pub_year + '-yil';
+                    const pg = document.createElement('span');
+                    pg.textContent = book.pages + ' bet';
+                    bm.append(yr, pg);
+                    body.append(bc, h4, au, ds, bm);
+                    card.append(cover, body);
+                    return card;
+                }));
+            }
+            libBtn.addEventListener('click', renderBooks);
+            libCat.addEventListener('change', renderBooks);
+            libInput.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); renderBooks(); } });
+            renderBooks();
+
+            /* ---------- News ---------- */
+            const newsGrid = document.getElementById('newsGrid');
+            newsGrid.replaceChildren.apply(newsGrid, NEWS.map(function (item) {
+                const card = document.createElement('article');
+                card.className = 'news-card';
+                const head = document.createElement('div');
+                head.className = 'news-card-head';
+                const badge = document.createElement('span');
+                badge.className = 'news-badge';
+                badge.textContent = item.category;
+                const dt = document.createElement('span');
+                dt.className = 'news-date';
+                const cal = document.createElement('i');
+                cal.className = 'fa-regular fa-calendar';
+                dt.append(cal, document.createTextNode(' ' + item.date));
+                head.append(badge, dt);
+                const h3 = document.createElement('h3');
+                h3.textContent = item.title;
+                const p = document.createElement('p');
+                p.textContent = item.excerpt;
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = 'service-link-btn';
+                const sp = document.createElement('span');
+                sp.textContent = 'To‘liq o‘qish';
+                const ar = document.createElement('i');
+                ar.className = 'fa-solid fa-arrow-right';
+                btn.append(sp, ar);
+                btn.addEventListener('click', function () { openNewsModal(item); });
+                card.append(head, h3, p, btn);
+                return card;
+            }));
+
+            /* ---------- Demo Request Form & Tracker (localStorage) ---------- */
+            const heroRequestCount = document.getElementById('heroRequestCount');
+            const requestForm = document.getElementById('requestForm');
+            const requestFeedback = document.getElementById('requestFeedback');
+            const trackForm = document.getElementById('trackForm');
+            const trackCodeInput = document.getElementById('trackCodeInput');
+            const trackResult = document.getElementById('trackResult');
+
+            heroRequestCount.textContent = String(loadSavedRequests().length);
+
+            function showFeedback(type, msg) {
+                requestFeedback.className = 'feedback-banner ' + (type === 'success' ? 'is-success' : 'is-error');
+                requestFeedback.textContent = msg;
+                requestFeedback.hidden = false;
+            }
+
+            requestForm.addEventListener('submit', function (e) {
+                e.preventDefault();
+                const fullName = document.getElementById('reqFullName').value.trim();
+                const phone = normalizePhone(document.getElementById('reqPhone').value);
+                const serviceId = Number(reqServiceSelect.value || 0);
+                const email = document.getElementById('reqEmail').value.trim();
+                const message = document.getElementById('reqMessage').value.trim();
+
+                if (fullName.length < 3) {
+                    showFeedback('error', 'F.I.Sh. kamida 3 ta belgidan iborat bo‘lishi kerak.');
+                    return;
+                }
+                if (!phone) {
+                    showFeedback('error', 'O‘zbekiston telefon raqamini to‘liq kiriting (masalan: +998 90 123 45 67).');
+                    return;
+                }
+                const svc = SERVICES.find(function (s) { return s.id === serviceId; });
+                if (!svc) {
+                    showFeedback('error', 'Iltimos, elektron xizmat turini tanlang.');
+                    return;
+                }
+                if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                    showFeedback('error', 'Email manzili noto‘g‘ri formatda.');
+                    return;
+                }
+
+                const list = loadSavedRequests();
+                const dup = list.find(function (r) { return r.phone === phone && r.service_id === serviceId; });
+                if (dup) {
+                    showFeedback('error', 'Bu telefon raqami bilan tanlangan xizmat bo‘yicha faol murojaat allaqachon mavjud (Raqam: ' + dup.reference_code + ').');
+                    return;
+                }
+
+                const ref = 'OT-2026-' + String(Math.floor(10000 + Math.random() * 89999));
+                list.unshift({
+                    reference_code: ref,
+                    full_name: fullName,
+                    masked_name: maskName(fullName),
+                    phone: phone,
+                    service_id: serviceId,
+                    service_name: svc.title,
+                    message: message,
+                    status_label: 'Yangi',
+                    status_color: '#0284c7',
+                    status_bg: '#e0f2fe',
+                    admin_note: 'Demo rejim: brauzer xotirasida saqlandi.'
+                });
+                saveRequests(list);
+                heroRequestCount.textContent = String(list.length);
+                trackCodeInput.value = ref;
+                requestForm.reset();
+                showFeedback('success', 'Rahmat, ' + fullName + '! "' + svc.title + '" xizmati bo‘yicha murojaatingiz qabul qilindi. Kuzatuv kodingiz: ' + ref + '.');
+            });
+
+            trackForm.addEventListener('submit', function (e) {
+                e.preventDefault();
+                const code = trackCodeInput.value.trim().toUpperCase();
+                const list = loadSavedRequests();
+                const item = list.find(function (r) { return r.reference_code === code; });
+                trackResult.hidden = false;
+                if (!item) {
+                    trackResult.className = 'track-result is-error';
+                    trackResult.textContent = 'Bunday raqamli murojaat topilmadi. Avval shu sahifadan murojaat yuborib ko‘ring.';
+                    return;
+                }
+                trackResult.className = 'track-result';
+                const rows = [
+                    ['Kod:', item.reference_code],
+                    ['Murojaatchi:', item.masked_name],
+                    ['Xizmat:', item.service_name],
+                    ['Holat:', item.status_label, true],
+                    ['Izoh:', item.admin_note]
+                ];
+                trackResult.replaceChildren.apply(trackResult, rows.map(function (r) {
+                    const div = document.createElement('div');
+                    div.className = 'track-row';
+                    const lbl = document.createElement('span');
+                    lbl.textContent = r[0];
+                    const val = document.createElement(r[2] ? 'span' : 'strong');
+                    if (r[2]) {
+                        val.className = 'track-status-pill';
+                        val.style.color = item.status_color;
+                        val.style.background = item.status_bg;
+                    }
+                    val.textContent = r[1];
+                    div.append(lbl, val);
+                    return div;
+                }));
+            });
+        })();
+    </script>
+</body>
+</html>

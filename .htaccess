@@ -1,5 +1,6 @@
 Options -Indexes
 AddDefaultCharset UTF-8
+DirectoryIndex index.php index.html
 
 <IfModule mod_headers.c>
     Header set X-Content-Type-Options "nosniff"

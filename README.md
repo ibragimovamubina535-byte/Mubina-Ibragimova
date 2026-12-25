@@ -1,5 +1,8 @@
 # Oliy Ta'lim — Elektron Xizmatlar Portali (PHP OOP + MySQL / XAMPP)
 
+🌐 **Onlayn demo (GitHub Pages):** https://ibragimovamubina535-byte.github.io/Mubina-Ibragimova/  
+*(Eslatma: GitHub Pages statik `index.html` demo rejimini ochadi; to‘liq PHP OOP + MySQL + Admin panel versiyasi XAMPP da `index.php` orqali ishlaydi.)*
+
 Ushbu loyiha `mubinaxon.html` asosida **KUAF loyihasi arxitekturasiga mos ravishda** to‘liq **PHP OOP (PDO) + MySQL** tizimiga o‘tkazilgan mustaqil ish veb-ilovasidir.
 
 ## Imkoniyatlar
